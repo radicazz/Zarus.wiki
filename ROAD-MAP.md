@@ -1,36 +1,55 @@
-### WIL ROADMAP 
-***
+# WIL Development Roadmap  
+*(Unity 6 Game Project)*
 
+---
 
-## Phase 1 - Base Game and Mechanics
+## Phase 1 – Core Game Loop
 
-- Get Provinces in-game and implemented
-- Create interactable provinces for player
-- Create Timer and day system
-- Create UI screens and elements
-- Create virus and virus travel system (How does the virus progress and move between provinces) 
-- Create Cure system
+- Add South African provinces to the game world
+- Make provinces clickable/interactable for the player
+- Implement day/night timer and passing days system
+- Build basic UI screens and HUD elements
+- Implement virus spread logic between provinces
+- Implement basic cure progression system
 
-## Phase 2 - Upgrades and In-Depth 
+---
 
-- Refine virus and cure stats and values (virus progression) 
-- Create first 2 or 3 cure upgrades
-- Create first 2 or 3 income upgrades
-- Implement more final assets and elements
+## Phase 2 – Systems and Upgrades
 
-## Phase 3 - Extra features and Final Assets
+- Refine virus and cure stats, values, and progression
+- Add 2–3 cure-related upgrades
+- Add 2–3 income-related upgrades
+- Start replacing placeholder assets with final/near-final art and UI
 
-- Create a character which notifies the player if the virus moves provinces or evolves (or anything else) 
-- Create more upgrades for the cure and income
-- Create weather and aesthetic effects 
-- Create all UI screens and add all elements
-- implement final assets and elements
+---
 
-## Phase 4 - Polishing 
+## Phase 3 – Features and Content
 
-- Fix any game bugs 
-- Game Balancing
-- Polishing UI screens
-****
-## !!! Please make sure to take many screenshots at each stage of development so Caleb can work on the massive document that we also need to submit which is 70% of the assignment !!!
-****
+- Add a character/guide that:
+  - Notifies the player when the virus spreads or evolves  
+  - Highlights important events/changes
+- Add more cure and income upgrades
+- Add weather effects and visual polish (e.g. particles, lighting tweaks)
+- Build all remaining UI screens and hook up all UI elements
+- Implement all final assets (maps, icons, characters, etc.)
+
+---
+
+## Phase 4 – Polish and Balancing
+
+- Fix gameplay and UI bugs
+- Balance virus difficulty, upgrade costs, and pacing
+- Polish all UI screens and transitions
+
+---
+
+## Important: Documentation Screenshots
+
+Please take **lots of screenshots at every major stage** (for all phases):
+
+- New features added
+- UI changes
+- Visual/art updates
+- Balancing and polish changes
+
+These screenshots are **critical** for Caleb’s large written document, which is worth **70% of the assignment**.
